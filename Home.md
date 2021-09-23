@@ -10,7 +10,7 @@
 ## User Stories  
 Each of these should define an <u>**end-to-end flow**</u> of what a user can do in the app (like a branch of functionality). General format: As a (user role), I want to (goal) so that (reason), [for example.](https://www.uptech.team/blog/functional-vs-non-functional-requirements)  
 
-To see our most relevant user stories, please visit the [MVP page]
+To see our most relevant user stories, please visit the [MVP page](https://github.com/100devs/course-tracker/wiki/MVP)
 
 [MVP](https://github.com/100devs/course-tracker/wiki/MVP)  
 [Post-MVP](https://github.com/100devs/course-tracker/wiki/Post-MVP)  
