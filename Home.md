@@ -13,7 +13,8 @@ Each of these should define an <u>**end-to-end flow**</u> of what a user can do 
 To see our most relevant user stories, please visit the [MVP page]
 
 [MVP]
-[Post-MVP]
+[Post-MVP](https://github.com/100devs/course-tracker/wiki/Post-MVP)  
+
 ## Workflow  
 Pair programming - driver, navigator, and watchers  
 Code reviews for each PR (before merging into main)  
