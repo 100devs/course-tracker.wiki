@@ -1,0 +1,1 @@
+Here we can break our wireframe down into the components we'll need. We can also define our color palette, font-families, and anything else!
