@@ -12,7 +12,7 @@ Each of these should define an <u>**end-to-end flow**</u> of what a user can do 
 
 To see our most relevant user stories, please visit the [MVP page]
 
-[MVP]
+[MVP](https://github.com/100devs/course-tracker/wiki/MVP)  
 [Post-MVP](https://github.com/100devs/course-tracker/wiki/Post-MVP)  
 
 ## Workflow  
