@@ -5,7 +5,7 @@
 #### [User Wireframe](https://www.figma.com/proto/zYlexx2b5rDecH5MQi9eKe/100-DEVS---MVP-wireframe?node-id=612%3A14&scaling=scale-down-width&page-id=335%3A2&starting-point-node-id=611%3A4&show-proto-sidebar=1)  
 #### [Setup Visual Studio Code Live Share](https://www.youtube.com/watch?v=A2ceblXTBBc)  
 #### [Setting up more Live Share goodies (optional)](https://www.smashingmagazine.com/2018/09/visual-studio-live/)  
-#### [Setup linting](https://github.com/Colemodelo/wiki-practice/wiki/linting)
+#### [Setup linting](https://github.com/100devs/course-tracker/wiki/Linting)
 
 ## User Stories  
 Each of these should define an <u>**end-to-end flow**</u> of what a user can do in the app (like a branch of functionality). General format: As a (user role), I want to (goal) so that (reason), [for example.](https://www.uptech.team/blog/functional-vs-non-functional-requirements)  
