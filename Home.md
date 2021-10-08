@@ -9,6 +9,14 @@ To see our most relevant user stories, please visit the [MVP page](https://githu
 [Post-MVP](https://github.com/100devs/course-tracker/wiki/Post-MVP)  
 
 ## Workflow  
+### Agile
+#### Tasks
+
+The overall project is broken down into user stories. Stories are further broken into tasks, or some small action or output that would move the project forward. Team members can opt in to whichever tasks they would like. Tasks are in one of three main states: to do, in progress, and done. Tasks can also be back-logged if they are blocked, or require the completion of another task.
+
+#### Spikes
+A spike is timeboxed research, exploration or experimenting to generate feedback for overall project direction. The results or findings from a spike lead to more concrete and actionable tasks.
+
 ### Pair programming   
 Pair programming is an agile software development technique in which two programmers team up together and work off of one computer. One person assumes the role of the "driver" while the other assumes the role of the "navigator". However, due to the unique nature of this project, sometimes there may be more than one person assuming a role.  
 
