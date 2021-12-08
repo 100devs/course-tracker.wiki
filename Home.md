@@ -1,17 +1,21 @@
-# Welcome to the 100Devs Course-Tracker wiki!
+# Welcome to the 100Devs Task Lemon wiki!
+## What is Task Lemon?
 
-## User Stories  
-Each of these should define an <u>**end-to-end flow**</u> of what a user can do in the app (like a branch of functionality). General format: As a (user role), I want to (goal) so that (reason), [for example.](https://www.uptech.team/blog/functional-vs-non-functional-requirements)  
+Task Lemon is a course management app that facilitates teaching without a syllabus. This no-syllabus strategy is motivated by a well-observed trend that course attendance steeply drops after the first unit of a course is complete ([source 1](https://er.educause.edu/articles/2014/12/mooc-completion-and-retention-in-the-context-of-student-intent), [source 2](https://files.eric.ed.gov/fulltext/EJ1067937.pdf)). With this approach, instructors can adapt the course's pace and materials in response to the course participants' needs, while keeping the communication and course content clear and organized.
 
-To see our most relevant user stories, please visit the [MVP page](https://github.com/100devs/course-tracker/wiki/MVP)
-
-[MVP](https://github.com/100devs/course-tracker/wiki/MVP)  
-[Post-MVP](https://github.com/100devs/course-tracker/wiki/Post-MVP)  
+Task Lemon has a RESTful API for the content management system built with Node.js. Course content is stored in a NoSQL database. Users can log in and interact with course content through a UI built with React. Course administrators have permission to create and edit content.
 
 ## Workflow  
 ### Agile
-#### Tasks
+#### User Stories  
+Each user story should define an *end-to-end flow* of what a user can do in the app (like a branch of functionality). Here is more general information on [gathering functional and non-functional requirements](https://www.uptech.team/blog/functional-vs-non-functional-requirements).
 
+The general format for writing a user story is: 
+> As a (user role), I want to (goal) so that (reason). 
+
+Here are our user stories for the [MVP](https://github.com/100devs/course-tracker/wiki/MVP) and [Post-MVP](https://github.com/100devs/course-tracker/wiki/Post-MVP).
+
+#### Tasks
 The overall project is broken down into user stories. Stories are further broken into tasks, or some small action or output that would move the project forward. Team members can opt in to whichever tasks they would like. Tasks are in one of three main states: to do, in progress, and done. Tasks can also be back-logged if they are blocked, or require the completion of another task.
 
 #### Spikes
@@ -27,22 +31,20 @@ Since 100Devs is global and remote, meeting at a single workstation is impossibl
 To learn more about pair programming visit this [link](https://martinfowler.com/articles/on-pair-programming.html)  
  
 ### Code reviews  
-For each PR (before merging into main)  
+Each pull request needs to be reviewed by at least one member who does not have a commit on the PR before merging. 
 
 ## Backlog  
-Things we want to implement at some point.  
+Things we want to implement (post-MVP):
 
 - Admin assigns students to cohorts
     - How to handle advanced students?  
-
 - Recover lost password  
-- Choosing a name for the app  
 - Cohorts close out at the end, available but archived, open-source and public  
 - Gamifying the app  
 - Alumni directory - see what they're working on and possibly network with them  
 
 ## Questions  
-Things we're exploring and need clarity around, these may not be implemented.  
+Things we're exploring: 
 - What do users have access to? Can they see all weeks?  
 - Time sensitive announcements or tasks? Suggested time to complete per task?  
 - Can users add their own tasks for themselves?  
